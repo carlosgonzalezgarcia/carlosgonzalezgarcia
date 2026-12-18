@@ -4,7 +4,6 @@
 
 Vivo a caballo entre la infraestructura y el producto: administro Windows Server, Linux/Ubuntu, redes y parques con RMM, y construyo aplicaciones completas —base de datos, API, interfaz e instalador— para negocios reales. Mitad soporte y sistemas, mitad código.
 
-## Perfil 50/50
 
 ### Sistemas y soporte (SysAdmin)
 
